@@ -9,3 +9,6 @@ then from you Steam copy, after choosing the browse local file option, you shoul
 <img width="1088" height="306" alt="image" src="https://github.com/user-attachments/assets/a2bff04b-4484-4134-b15f-7f874e1f8748" />
 ignore the port_log.txt, this is only to help me figure out what went wrong or how slow a given cutscene runs at.
 Afterwards, you may install the VPK, and enjoy SADX on your Vita!
+
+How to set up mods on SADX VITA:
+W.I.P (will update this section soon).
